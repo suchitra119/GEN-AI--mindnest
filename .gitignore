@@ -1,0 +1,37 @@
+# ==========================================
+# MindNest Git Ignore Rules
+# ==========================================
+
+# Private environment variables (NEVER commit your real API key!)
+.env
+.env.local
+.env.*.local
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Local SQLite Database Files (personal study data)
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.db
+
+# Testing & Coverage Caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor & Operating System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
